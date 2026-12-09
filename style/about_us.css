@@ -1,0 +1,109 @@
+.page-banner {
+  width: min(1200px, 92%); 
+  margin: 0 auto; 
+  padding: clamp(28px, 4vw, 52px) clamp(22px, 4vw, 56px);
+  box-shadow: 0 12px 36px rgba(20, 40, 50, .25);
+}
+
+.page-banner h1 { 
+  margin: 0; 
+  font: 700 clamp(2rem, 4vw, 3rem)/1.1 var(--font-brand);
+}
+
+.page-banner__script {
+  margin: 4px 0 0;
+  font: 400 clamp(1.8rem, 3.6vw, 2.8rem)/1.1 var(--font-script);
+  color: #414C50; 
+  text-shadow: 0 0 6px #fff, 0 0 10px #fff;
+}
+
+.content-page { padding: 44px 0 20px; display: grid; gap: 28px; }
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: var(--red);
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  font-size: .8rem;
+}
+
+.prose-card, .mini-card, .faq-item {
+  background: #FFF8EF;
+  border-radius: 24px;
+  box-shadow: 0 8px 26px rgba(120, 70, 20, .12);
+}
+
+.prose-card { padding: clamp(22px, 3.5vw, 40px); }
+
+.prose-card p { margin: 0 0 12px; max-width: 75ch; color: #3a3028; }
+
+.card-trio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.mini-card { padding: 24px; }
+
+.mini-card h3 {
+  margin: 0 0 8px;
+  font: 600 1.3rem var(--font-heading);
+  color: var(--brown);
+}
+
+.mini-card p { margin: 0; color: #3a3028; }
+
+.mini-card a, .prose-card a, .faq-item a {
+  color: var(--red);
+  font-weight: 500;
+}
+
+.tips {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 8px;
+  color: #3a3028;
+}
+
+code {
+  background: #F3E2CB;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: .92em;
+}
+
+.faq-list {
+  display: grid;
+  gap: 14px;
+  max-width: 860px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.faq-item { padding: 0; overflow: hidden; }
+
+.faq-item summary {
+  cursor: pointer;
+  padding: 18px 24px;
+  font: 600 1.15rem var(--font-heading);
+  color: var(--brown);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+
+.faq-item summary::after {
+  content: "＋";
+  color: var(--amber-dark);
+  font-size: 1.2rem;
+}
+
+.faq-item[open] summary::after { content: "－"; }
+
+.faq-item p { margin: 0; padding: 0 24px 20px; color: #3a3028; }
